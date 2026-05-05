@@ -1,0 +1,159 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[UTF8,fontset=mac]{ctex}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,hyperref,enumitem,caption,float,xcolor,titlesec,subcaption}
+\usepackage[backgroundcolor=blue!5,linewidth=0pt,innerleftmargin=8pt,innerrightmargin=8pt]{mdframed}
+\graphicspath{{figures/}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 精读报告：PAPER_TITLE_SHORT}
+\fancyhead[R]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!70!black}
+\titleformat{\section}{\Large\bfseries\color{blue!50!black}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{blue!40!black}}{\thesubsection}{1em}{}
+
+\title{\LARGE\textbf{论文精读报告}\\[6pt]
+\large FULL_PAPER_TITLE\\[4pt]
+\normalsize arXiv: ARXIV_ID | YEAR | 引用数: CITATIONS}
+\author{精读生成 by Hermes Agent}
+\date{\today}
+
+\newmdenv[backgroundcolor=blue!5,linewidth=0pt,innerleftmargin=8pt,innerrightmargin=8pt]{keybox}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\noindent\textbf{摘要：}REVIEW_SUMMARY
+
+\tableofcontents
+\newpage
+
+%==========================================================================
+\section{核心任务}
+%==========================================================================
+
+% Describe the core problem this paper addresses and why it matters.
+
+\begin{keybox}
+\textbf{核心问题：}CORE_QUESTION
+\end{keybox}
+
+%==========================================================================
+\section{现有方法与存在的不足}
+%==========================================================================
+
+% Gap Part 1: What existing approaches exist and what are their specific limitations?
+
+\subsection{METHOD_NAME_1}
+
+\textbf{做法}：DESCRIPTION
+
+\textbf{不足}：
+\begin{itemize}[leftmargin=1.5em]
+  \item LIMITATION_1
+  \item LIMITATION_2
+\end{itemize}
+
+\begin{keybox}
+\textbf{Gap逻辑链（第一环）：}GAP_CHAIN_PART_1
+\end{keybox}
+
+%==========================================================================
+\section{已有研究如何解决不足}
+%==========================================================================
+
+% Gap Part 2: What prior attempts have been made to address these limitations?
+
+\begin{keybox}
+\textbf{Gap逻辑链（第二环）：}GAP_CHAIN_PART_2
+\end{keybox}
+
+%==========================================================================
+\section{又引入什么问题}
+%==========================================================================
+
+% Gap Part 3: What new problems do those solutions create? → This is where motivation emerges.
+
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{PROBLEM_1}
+    \item \textbf{PROBLEM_2}
+    \item \textbf{PROBLEM_3}
+\end{enumerate}
+
+\begin{keybox}
+\textbf{Gap逻辑链（第三环→动机导出）：}GAP_CHAIN_PART_3
+\end{keybox}
+
+%==========================================================================
+\section{本文方法}
+%==========================================================================
+
+% Core methodology addressing the gap. Include architecture figures.
+
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[width=\textwidth]{fig_arch.png}
+%     \caption{Architecture diagram}
+%     \label{fig:arch}
+% \end{figure}
+
+\begin{keybox}
+\textbf{技术贡献总结：}
+\begin{enumerate}[leftmargin=1.5em]
+    \item CONTRIBUTION_1
+    \item CONTRIBUTION_2
+    \item CONTRIBUTION_3
+\end{enumerate}
+\end{keybox}
+
+%==========================================================================
+\section{实现路径}
+%==========================================================================
+
+% Implementation details: data collection, training, loss functions, etc.
+
+%==========================================================================
+\section{实验设置}
+%==========================================================================
+
+\subsection{评估指标}
+% Metrics used for evaluation.
+
+\subsection{基线方法}
+% Baselines and comparison methods.
+
+%==========================================================================
+\section{实验结果}
+%==========================================================================
+
+\subsection{主实验结果}
+% Main results table + key findings.
+
+\subsection{消融实验}
+% Ablation studies.
+
+\subsection{分析}
+% Qualitative analysis, generalization, scalability.
+
+\subsection{局限性}
+% Limitations acknowledged.
+
+%==========================================================================
+\section{总结}
+%==========================================================================
+
+\begin{keybox}
+\textbf{核心贡献：}CORE_CONTRIBUTION_SUMMARY
+\end{keybox}
+
+\textbf{未来方向：}
+\begin{enumerate}[leftmargin=1.5em]
+    \item FUTURE_1
+    \item FUTURE_2
+\end{enumerate}
+
+\end{document}
